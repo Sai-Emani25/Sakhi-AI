@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">MathBuddy</string>
+    <string name="mathbuddy_subtitle">Daily Arithmetic &amp; Quick Quiz</string>
+    <string name="calculator_tab">Calculator</string>
+    <string name="quiz_tab">Math Quiz</string>
+    <string name="quick_exit">Quick Exit</string>
+    <string name="sakhi_home_title">Sakhi</string>
+    <string name="sakhi_private_badge">Private Space</string>
+    <string name="cd_quick_exit">Quick exit back to MathBuddy calculator</string>
+    <string name="cd_read_aloud">Read this card aloud</string>
+    <string name="cd_stop_speaking">Stop reading aloud</string>
+    <string name="cd_voice_input">Speak your question</string>
+    <string name="cd_send_message">Send message</string>
+    <string name="cd_sakhi_illustration">Warm illustration of an older sister talking kindly with a younger girl</string>
+    <string name="cd_plain_box_illustration">Plain unbranded kraft box tied with twine</string>
+    <string name="study_reminder_channel_name">MathBuddy Study Alerts</string>
+    <string name="study_reminder_title">MathBuddy Study Time</string>
+    <string name="study_reminder_body">Time for your daily math practice!</string>
+</resources>

@@ -1,0 +1,52 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Stores a signed-in user's preferred Indian language and onboarding completion state.",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string",
+          "description": "Authenticated Firebase UID owning this profile document."
+        },
+        "displayName": {
+          "type": "string",
+          "description": "Optional display name from Google Sign-In."
+        },
+        "selectedLanguageCode": {
+          "type": "string",
+          "description": "BCP-47 language code chosen during fresh account setup (e.g. hi-IN, ta-IN)."
+        },
+        "languageSetupCompleted": {
+          "type": "boolean",
+          "description": "True once the user completes fresh account language selection."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp()) when profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp (FieldValue.serverTimestamp()) when profile was last updated."
+        }
+      },
+      "required": [
+        "userId",
+        "selectedLanguageCode",
+        "languageSetupCompleted",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProfile"
+      },
+      "description": "Per-user private language and onboarding profile."
+    }
+  }
+}

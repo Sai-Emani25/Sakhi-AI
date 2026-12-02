@@ -1,0 +1,6 @@
+{
+  "name": "MathBuddy",
+  "description": "MathBuddy calculator & study companion with a private, offline-first women's health vault (Sakhi) featuring PCOS cycle tracking, multilingual Gemini AI support, and discreet community health services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
